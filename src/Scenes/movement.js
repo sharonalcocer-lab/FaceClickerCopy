@@ -99,6 +99,8 @@ class Movement extends Phaser.Scene{
 }
 
 
+//ok i fixed this last bug!
+
 }
 
 
